@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Texas College Student Portal — Redesigned Prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="proto-root">
+  <div class="proto-header">
+    <h1>Texas College Student Portal — Redesigned Prototype</h1>
+    <p>Mid-fidelity desktop flow (1920×1080) for the Course Registration task, redesigned around the three usability
+      problems found in the heuristic evaluation. Each screen below is tagged with the fix it demonstrates.</p>
+    <div class="legend">
+      <span class="tag-feedback">● System Feedback</span>
+      <span class="tag-language">● Match with Real World</span>
+      <span class="tag-error">● Error Prevention</span>
+    </div>
+  </div>
+
+  <div class="flow">
+
+    <!-- SCREEN 1: LOGIN -->
+    <div class="frame-wrap">
+      <div class="frame-badge">1</div>
+      <div class="device">
+        <div class="chrome"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">portal.texascollege.edu/login</span></div>
+        <div class="screen login-screen">
+          <div class="login-left">
+            <div class="logo">TC</div>
+            <h2>Texas College<br/>Student Portal</h2>
+            <p>Register for classes, check results, and pay fees — all in one place.</p>
+          </div>
+          <div class="login-right">
+            <h3>Log in to your account</h3>
+            <div class="sub">Use your student ID and password.</div>
+            <div class="field"><label>Username</label><div class="input">jsmith2026</div></div>
+            <div class="field"><label>Password</label><div class="input">••••••••</div></div>
+            <button class="btn btn-primary btn-block">Log In</button>
+            <a class="link">Forgot your password?</a>
+          </div>
+        </div>
+      </div>
+      <div class="caption"><h3>Screen 1 · Login</h3><p>Simple two-field login with clear labels — no jargon before the student is even in.</p></div>
+    </div>
+
+    <div class="connector">
+      <div class="pill">Student enters ID + password → clicks Log In</div>
+      <svg width="20" height="26" viewBox="0 0 20 26"><path d="M10 0v18M2 14l8 8 8-8" stroke="#1E3A8A" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+
+    <!-- SCREEN 2: DASHBOARD -->
+    <div class="frame-wrap">
+      <div class="frame-badge">2</div>
+      <div class="device">
+        <div class="chrome"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">portal.texascollege.edu/dashboard</span></div>
+        <div class="screen">
+          <div class="topbar">
+            <div class="brand"><span class="sq"></span>Texas College Portal</div>
+            <div class="right">Fall 2026 <span class="avatar">JS</span></div>
+          </div>
+          <div class="welcome"><h3>Welcome back, Jamie 👋</h3><p>Here's what you can do today.</p></div>
+          <div class="card-grid">
+            <div class="dcard"><div class="icon">📘</div><h4>Course Registration</h4><p>Pick your classes for the semester.</p><div class="go">Open →</div></div>
+            <div class="dcard"><div class="icon">📖</div><h4>Library</h4><p>Search books and reserve study rooms.</p><div class="go">Open →</div></div>
+            <div class="dcard"><div class="icon">📊</div><h4>Results</h4><p>View grades and request your transcript.</p><div class="go">Open →</div></div>
+            <div class="dcard"><div class="icon">💳</div><h4>Fee Payment</h4><p>Pay tuition and check your balance.</p><div class="go">Open →</div></div>
+          </div>
+          <div class="helper-note"><span class="tooltip-icon">i</span> "Request My Transcript" replaces the old "Academic Transcript Request" label.</div>
+        </div>
+      </div>
+      <div class="caption"><h3>Screen 2 · Dashboard</h3><p>Plain-language cards replace menu jargon so a first-year student always knows where to click.</p></div>
+    </div>
+
+    <div class="connector">
+      <div class="pill">Clicks "Course Registration" card</div>
+      <svg width="20" height="26" viewBox="0 0 20 26"><path d="M10 0v18M2 14l8 8 8-8" stroke="#1E3A8A" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+
+    <!-- SCREEN 3: COURSE REGISTRATION -->
+    <div class="frame-wrap">
+      <div class="frame-badge">3</div>
+      <div class="frame-tags"><span class="tag-language">Plain Language</span><span class="tag-error">Error Prevention</span></div>
+      <div class="device">
+        <div class="chrome"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">portal.texascollege.edu/registration</span></div>
+        <div class="screen">
+          <div class="breadcrumb">Dashboard &nbsp;›&nbsp; <b>Course Registration</b></div>
+          <div class="row-between">
+            <h3>Select your courses</h3>
+            <div class="select-box">Semester: <b>Fall 2026</b> ▾</div>
+          </div>
+          <div class="course-list">
+            <div class="course-item checked"><div class="chk on"></div><div class="cinfo"><div class="code">CS 201</div><div class="name">Data Structures</div></div><div class="credits">3 credits</div></div>
+            <div class="course-item checked"><div class="chk on"></div><div class="cinfo"><div class="code">CS 310</div><div class="name">Networking</div></div><div class="credits">3 credits</div></div>
+            <div class="course-item"><div class="chk"></div><div class="cinfo"><div class="code">MATH 210</div><div class="name">Calculus II</div></div><div class="credits">4 credits</div></div>
+            <div class="course-item"><div class="chk"></div><div class="cinfo"><div class="code">ENG 205</div><div class="name">Technical Writing</div></div><div class="credits">2 credits</div></div>
+            <div class="course-item"><div class="chk"></div><div class="cinfo"><div class="code">—</div><div class="name">Request Special Approval<span class="tooltip-icon">i</span></div></div><div class="credits">was "Registration Override"</div></div>
+          </div>
+          <div class="foot-row"><button class="btn btn-primary">Next</button></div>
+        </div>
+      </div>
+      <div class="caption"><h3>Screen 3 · Course Registration</h3><p>Renamed labels + a tooltip explain unfamiliar terms; the system checks selections before letting the student continue.</p></div>
+    </div>
+
+    <div class="connector">
+      <div class="pill">Clicks Next → system checks prerequisites automatically</div>
+      <svg width="20" height="26" viewBox="0 0 20 26"><path d="M10 0v18M2 14l8 8 8-8" stroke="#1E3A8A" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+
+    <!-- SCREEN 4: VALIDATION -->
+    <div class="frame-wrap">
+      <div class="frame-badge">4</div>
+      <div class="frame-tags"><span class="tag-error">Error Prevention</span></div>
+      <div class="device">
+        <div class="chrome"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">portal.texascollege.edu/registration/check</span></div>
+        <div class="screen">
+          <div class="breadcrumb">Dashboard &nbsp;›&nbsp; Course Registration &nbsp;›&nbsp; <b>Check Your Selection</b></div>
+          <div class="warn-banner">
+            <div class="wicon">!</div>
+            <div><h4>Networking requires Data Structures to be completed first.</h4><p>Remove Networking from this semester, or contact your advisor if you've already completed Data Structures elsewhere.</p></div>
+          </div>
+          <div class="conflict-row"><div class="name">CS 310 · Networking</div><div class="tag">Needs CS 201 first</div></div>
+          <div class="course-item checked" style="margin-bottom:8px;"><div class="chk on"></div><div class="cinfo"><div class="code">CS 201</div><div class="name">Data Structures</div></div><div class="credits">3 credits</div></div>
+          <div class="foot-row"><button class="btn btn-outline">Go Back</button></div>
+        </div>
+      </div>
+      <div class="caption"><h3>Screen 4 · Validation</h3><p>Real-time, plain-language warning catches the mistake before submission — not after.</p></div>
+    </div>
+
+    <div class="connector">
+      <div class="pill">Removes Networking → clicks Next again → selection now valid</div>
+      <svg width="20" height="26" viewBox="0 0 20 26"><path d="M10 0v18M2 14l8 8 8-8" stroke="#1E3A8A" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+
+    <!-- SCREEN 5: CONFIRMATION -->
+    <div class="frame-wrap">
+      <div class="frame-badge">5</div>
+      <div class="frame-tags"><span class="tag-error">Error Prevention</span></div>
+      <div class="device">
+        <div class="chrome"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">portal.texascollege.edu/registration/confirm</span></div>
+        <div class="screen">
+          <div class="breadcrumb">Dashboard &nbsp;›&nbsp; Course Registration &nbsp;›&nbsp; <b>Confirm</b></div>
+          <div class="row-between"><h3>Review before you confirm</h3></div>
+          <div class="summary-card">
+            <h4>Fall 2026 · 2 courses selected</h4>
+            <div class="sum-row"><span>CS 201 — Data Structures</span><span>3 credits</span></div>
+            <div class="sum-row"><span>ENG 205 — Technical Writing</span><span>2 credits</span></div>
+            <div class="sum-row total"><span>Total</span><span>5 credits</span></div>
+          </div>
+          <div class="foot-row"><button class="btn btn-outline">Edit Selection</button><button class="btn btn-primary">Confirm Registration</button></div>
+        </div>
+      </div>
+      <div class="caption"><h3>Screen 5 · Confirmation</h3><p>One clear review step — not several redundant confirmations — respects the expert user's time.</p></div>
+    </div>
+
+    <div class="connector">
+      <div class="pill">Clicks Confirm → button shows a spinner and disables while the request is processed</div>
+      <svg width="20" height="26" viewBox="0 0 20 26"><path d="M10 0v18M2 14l8 8 8-8" stroke="#1E3A8A" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+
+    <!-- SCREEN 6: SUCCESS -->
+    <div class="frame-wrap">
+      <div class="frame-badge">6</div>
+      <div class="frame-tags"><span class="tag-feedback">System Feedback</span></div>
+      <div class="device">
+        <div class="chrome"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">portal.texascollege.edu/registration/success</span></div>
+        <div class="screen">
+          <div class="success-wrap">
+            <div class="check-circle"><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Registration Successful</h3>
+            <p>You're enrolled in 2 courses for Fall 2026. A confirmation email is on its way.</p>
+            <button class="btn btn-primary">Return to Dashboard</button>
+          </div>
+        </div>
+      </div>
+      <div class="caption"><h3>Screen 6 · Success</h3><p>A clear confirmation message closes the loop, so the student never wonders if the click "worked."</p></div>
+    </div>
+
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
